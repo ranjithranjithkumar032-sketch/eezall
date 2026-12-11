@@ -1,0 +1,28 @@
+
+/* EezalL - Global Website Background */
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  width: 100%;
+  background-color:blue !important;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Apply background to all pages */
+* {
+  box-sizing: border-box;
+}
+
+.app,
+.main-content,
+.page-container {
+  background-color: #7fb3e8;
+  min-height: 100vh;
+}
